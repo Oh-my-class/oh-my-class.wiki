@@ -4,10 +4,10 @@ This documentation was created with the help of [Arc42](https://arc42.org/).
 
 # Table of Contents
 
-1. [Introduction and Goals](./01.-Introduction-and-Goals.md)
-2. [Constraints](./02.-Constraints.md)
-3. [Context and Scope](./03.-Context-and-scope.md)
-4. [Solution Strategy](./04.-Solution-Strategy.md)
+1. [Introduction and Goals](01.-Introduction-and-Goals)
+2. [Constraints](02.-Constraints)
+3. [Context and Scope](./03.-Context-and-scope)
+4. [Solution Strategy](./04.-Solution-Strategy)
 5. []()
 6. []()
 7. []()
@@ -15,4 +15,4 @@ This documentation was created with the help of [Arc42](https://arc42.org/).
 9. []()
 10. []()
 11. []()
-12. [Glossary](./12.-Glossary.md)
+12. [Glossary](./12.-Glossary)
