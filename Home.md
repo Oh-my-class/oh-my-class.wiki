@@ -8,7 +8,7 @@ This documentation was created with the help of [Arc42](https://arc42.org/).
 2. [Constraints](02.-Constraints)
 3. [Context and Scope](03.-Context-and-scope)
 4. [Solution Strategy](04.-Solution-Strategy)
-5. [Block View](05-Block-View)
+5. [Block View](05.-Block-View)
 6. []()
 7. []()
 8. []()
